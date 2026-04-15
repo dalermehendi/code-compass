@@ -2,7 +2,7 @@
 https://code-compass-mu.vercel.app/
 
 Code Compass helps you find your perfect coding partner for hackathons, projects, and collaborations.  
-Built with ❤️ by Aryan.
+Built by Sameehan.
 
 ## 🚀 Tech Stack
 
